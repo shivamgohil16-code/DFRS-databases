@@ -1,0 +1,16 @@
+{
+  "name": "dfrs-discord-auth",
+  "version": "1.0.0",
+  "description": "DFRS Personnel & Quota Database with Discord OAuth2 & Server Role Sync",
+  "main": "server.js",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.1",
+    "express-session": "^1.18.1"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "ownerDiscordIds": ["1250328296953090096"],
+  "ranks": {
+    "1253402761261879336": { "rank": "AOC", "unitId": "group2", "level": 95 },
+    "1253772975824572508": { "rank": "GOC", "unitId": "group2", "level": 90 },
+    "1421954975944278189": { "rank": "WOC", "unitId": "wing85", "level": 75 },
+    "1253401120550948886": { "rank": "CO", "unitId": "dfrs_hq", "level": 65 },
+    "1276674880556765275": { "rank": "DCO", "unitId": "dfrs_hq", "level": 60 },
+    "1278287112419938314": { "rank": "FWO", "unitId": "dfrs_hq", "level": 55 },
+    "1253872353616855131": { "rank": "BC", "unitId": "brigade9", "level": 50 },
+    "1547627480897028117": { "rank": "BO", "unitId": "brigade9", "level": 45 },
+    "1264010655040540703": { "rank": "BSO", "unitId": "brigade9", "level": 40 },
+    "1283339194470760528": { "rank": "LFF", "unitId": "brigade9", "level": 30 },
+    "1279802600979431538": { "rank": "SFF", "unitId": "brigade9", "level": 20 },
+    "1253401121335279728": { "rank": "FF", "unitId": "brigade9", "level": 15 },
+    "1279802701621755945": { "rank": "JFF", "unitId": "brigade9", "level": 10 }
+  },
+  "units": {
+    "ROLE_ID_NO4_BRIGADE": "brigade4",
+    "1253402370277249226": "brigade9"
+  },
+  "quals": {
+    "1278819843805679667": "ADQ",
+    "1367269093928865792": "LDQ",
+    "1360267549325136033": "SCQ",
+    "1367481916634173490": "IRUDQ",
+    "1459898488824401970": "RTC",
+    "1523109492307398706": "Medic",
+    "1386635850187673600": "Winching qual",
+    "1253419725355221003": "FIOQ"
+  },
+  "loaRoleId": null
+}
